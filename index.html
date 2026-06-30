@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1 id="heading">Hello</h1>
+
+    <div class="container">
+
+        <div class="box" id="redBox" onclick="changeColor('redBox','red')">
+            Red
+        </div>
+
+        <div class="box" id="blueBox" onclick="changeColor('blueBox','blue')">
+            Blue
+        </div>
+
+        <div class="box" id="greenBox" onclick="changeColor('greenBox','green')">
+            Green
+        </div>
+
+        <div class="box" id="yellowBox" onclick="changeColor('yellowBox','yellow')">
+            Yellow
+        </div>
+
+    </div>
+
+    <br>
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Enter your name">
+
+    <button onclick="greetUser()">
+        Greet Me
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
